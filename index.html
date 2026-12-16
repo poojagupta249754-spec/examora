@@ -107,3 +107,19 @@ function renderExams(){document.getElementById('examList').innerHTML=exams.map((
 function addExam(){let n=document.getElementById('examName').value;if(!n)return alert('Exam name likho');exams.push({n:n,s:document.getElementById('examStatus').value});renderExams();document.getElementById('examName').value='';alert('Exam Created ✅')}
 function toggleExam(i){exams[i].s=exams[i].s==='Published'?'Draft / Unpublished':'Published';renderExams()}
 </script></body></html>
+08 | Viva Q&A - What Will The Examiner Ask?
+
+Q1. What is EXAMORA?
+EXAMORA is a web-based online examination platform.
+
+Q2. Which technologies are used?
+HTML for structure, CSS for design, JavaScript for logic.
+
+Q3. How is the website hosted?
+It is hosted for free using GitHub Pages.
+
+Q4. What is the role of index.html?
+It is the homepage file which loads first in the browser.
+
+Q5. How to update the website?
+Edit index.html and commit the changes, the site updates automatically.
