@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EXAMORA 2.0 - Online Examination Platform</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#12121f;color:#fff;line-height:1.6}
+a{color:#b79cff;text-decoration:none}
+nav{position:sticky;top:0;background:#12121f;border-bottom:2px solid #7c3aed;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;z-index:99}
+.logo{font-size:26px;font-weight:900;letter-spacing:1px}.logo span{color:#a78bfa}
+nav div a{margin-left:18px;font-weight:600;font-size:14px}
+.btn{background:#7c3aed;color:#fff!important;padding:11px 22px;border-radius:30px;border:none;cursor:pointer;font-weight:700;display:inline-block}
+.btn2{background:#fff;color:#12121f!important}
+.hero{text-align:center;padding:70px 5% 50px;background:radial-gradient(circle at top,#2e1065,#12121f 70%)}
+.hero h1{font-size:52px;line-height:1.1}.hero h1 span{color:#a78bfa}
+.hero p{color:#c4b5fd;margin:18px 0;font-size:18px}
+.pill{display:inline-block;background:#1e1b2e;border:1px solid #444;padding:8px 20px;border-radius:20px;font-size:13px;letter-spacing:2px}
+section{padding:55px 5%;max-width:1100px;margin:auto}
+h2{font-size:32px;margin-bottom:8px}h2 span{color:#a78bfa}.sub{color:#aaa;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid3{grid-template-columns:1fr 1fr 1fr}
+.card{background:#1e1b2e;border:1px solid #333;padding:24px;border-radius:16px}.card h3{color:#c4b5fd;margin-bottom:8px}.card p,.card li{color:#ddd;font-size:14.5px}.card ul{padding-left:18px}
+.flow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;background:#1e1b2e;padding:22px;border-radius:14px;margin-top:16px}
+.flow b{background:#7c3aed;padding:10px 16px;border-radius:10px;font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.step{background:#1e1b2e;padding:18px;border-radius:14px;text-align:center;border-top:4px solid #7c3aed}.step b{font-size:28px;color:#a78bfa}
+.demo{background:#fff;color:#111;border-radius:20px;padding:28px;margin-top:10px}
+.demo h3{color:#6d28d9}.tabs{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}.tab{padding:10px 18px;border-radius:20px;border:2px solid #7c3aed;background:#fff;cursor:pointer;font-weight:700}.tab.active{background:#7c3aed;color:#fff}
+input,select{width:100%;padding:12px;border:1px solid #ccc;border-radius:10px;margin:8px 0}
+.q{margin:16px 0;padding:16px;background:#f5f3ff;border-radius:12px}.q b{display:block;margin-bottom:8px}.q label{display:block;padding:6px;cursor:pointer}
+.timer{font-size:22px;font-weight:900;color:#dc2626;text-align:right}
+table{width:100%;border-collapse:collapse;margin-top:12px}th,td{padding:10px;border-bottom:1px solid #ddd;text-align:left;font-size:14px}
+.viva details{background:#1e1b2e;padding:16px;border-radius:12px;margin-bottom:10px}.viva summary{cursor:pointer;font-weight:700;color:#c4b5fd}.viva p{margin-top:8px;color:#ddd;font-size:14.5px}
+footer{text-align:center;padding:30px;color:#aaa;border-top:1px solid #333}
+@media(max-width:700px){.grid,.grid3,.steps{grid-template-columns:1fr}.hero h1{font-size:36px}nav div{display:none}}
+</style></head>
+<body>
+<nav><div class="logo">EXAM<span>ORA</span> 2.0</div><div><a href="#home">Home</a><a href="#features">Features</a><a href="#arch">Architecture</a><a href="#demo">Live Demo</a><a href="#viva">Viva Q&A</a><a href="#team">Team</a></div><a class="btn" href="#demo">Try Live Demo →</a></nav>
+
+<div class="hero" id="home"><span class="pill">PLAN • PREPARE • ATTEMPT • REVIEW</span>
+<h1>EXAMORA <span>2.0</span><br>Online Examination<br>& Assessment Platform</h1>
+<p>A web platform for organizing online examinations, managing attempts, and reviewing results.</p>
+<a class="btn" href="#demo">Start Live Demo</a> &nbsp; <a class="btn btn2" href="#viva">Prepare for Viva</a>
+<p style="font-size:14px;color:#888;margin-top:20px">Presented by: Pooja Kumari • Anurag • Suhel Kumar • Pushkar</p>
+<p style="font-size:14px;color:#888">Frontend: HTML • CSS • JavaScript &nbsp;|&nbsp; Backend: Flask (Python) &nbsp;|&nbsp; Database: SQLite</p></div>
+
+<section id="features"><h2>01 | <span>Project Overview</span></h2><p class="sub">One application for exam access, timed assessments, answer submission and result review.</p>
+<div class="grid"><div class="card"><h3>👨‍🎓 Student Side</h3><ul><li>Register and sign in</li><li>Browse available exams</li><li>Attempt timed tests</li><li>Review scores and history</li><li>Manage profile details</li></ul></div>
+<div class="card"><h3>🛠️ Admin Side</h3><ul><li>Separate admin area</li><li>Create and manage exams</li><li>Maintain questions</li><li>Publish / Unpublish exams</li><li>Review student performance</li></ul></div></div></section>
+
+<section><h2>02 | <span>Problem & Solution</span></h2><div class="grid"><div class="card"><h3>❌ Challenge</h3><p>Manual exam workflows take time. Tracking deadlines, answers, attempts and scores by hand can introduce errors.</p></div>
+<div class="card"><h3>✅ EXAMORA Approach</h3><p>A single web app organizes exam access, timed attempts, answer handling, automatic scoring and result history.</p></div></div>
+<div class="card" style="margin-top:18px"><h3>Intended Benefits</h3><p>• Clear separation between student & admin &nbsp;• Faster access to exams & results &nbsp;• Central place for exams, questions, attempts, profiles &nbsp;• Consistent design</p></div></section>
+
+<section id="arch"><h2>03 | <span>System Architecture</span></h2><div class="grid"><div class="card"><h3>FRONTEND</h3><p>HTML = Structure<br>CSS = Styling & Animations<br>JavaScript = Client-side interactions</p></div>
+<div class="card"><h3>BACKEND + DATABASE</h3><p>Flask receives requests & applies logic.<br>SQLite stores persistent structured data.<br>Backend returns rendered pages / responses.</p></div></div>
+<div class="flow"><b>Browser / UI</b> → <b>Flask App</b> → <b>SQLite Database</b> → <b>Response</b></div>
+<p style="color:#aaa;font-size:14px;margin-top:12px"><b>Why SQLite?</b> Lightweight, file-based, perfect for student project & local development. For large public deployment, we need production DB + HTTPS + password hashing.</p></section>
+
+<section><h2>04 | <span>Main Features</span></h2><div class="grid grid3">
+<div class="card"><h3>🏠 Homepage</h3><p>Brand intro, navigation, features & demo entry.</p></div><div class="card"><h3>🔐 Authentication</h3><p>Register / Login & role-aware access.</p></div><div class="card"><h3>📝 Exam Workflow</h3><p>Discovery, timed attempts, saving, submission.</p></div>
+<div class="card"><h3>📊 Results</h3><p>Auto score for objective questions + history.</p></div><div class="card"><h3>👤 Profile</h3><p>Account view & profile updates.</p></div><div class="card"><h3>📋 Dashboards</h3><p>Separate Student / Admin layouts, responsive cards.</p></div></div></section>
+
+<section><h2>05 | <span>How System Works</span></h2><div class="steps">
+<div class="step"><b>1</b><p>Visit Homepage</p></div><div class="step"><b>2</b><p>Register / Login</p></div><div class="step"><b>3</b><p>Choose Exam</p></div><div class="step"><b>4</b><p>Attempt Timed Test</p></div><div class="step"><b>5</b><p>Submit Answers</p></div><div class="step"><b>6</b><p>Review Result</p></div></div></section>
+
+<section id="demo"><h2>06 | <span>Live Demonstration - Try It!</span></h2><p class="sub">Mam ko yahi dikhana hai. Neeche login karke exam de, timer chalega, result turant aayega.</p>
+<div class="demo">
+<div class="tabs"><button class="tab active" onclick="showTab('student',this)">👨‍🎓 Student Login</button><button class="tab" onclick="showTab('exam',this)">📝 Exam</button><button class="tab" onclick="showTab('result',this)">📊 Results</button><button class="tab" onclick="showTab('admin',this)">🛠️ Admin Panel</button></div>
+
+<div id="tab-student"><h3>Student Login (Demo)</h3><p style="font-size:14px">Demo Account: <b>student@examora.com / 1234</b> - Koi bhi naam bhi chalega</p><input id="sname" placeholder="Enter Your Name - e.g. Pooja Kumari"><input id="semail" placeholder="Email - student@examora.com"><input type="password" placeholder="Password - 1234"><button class="btn" onclick="login()">Login as Student →</button><p id="loginMsg" style="margin-top:10px;font-weight:700;color:green"></p></div>
+
+<div id="tab-exam" style="display:none"><h3>General Knowledge Test - 5 Questions, 2 Minutes</h3><div class="timer">⏰ Time Left: <span id="timer">02:00</span></div><div id="questions"></div><button class="btn" onclick="submitExam()">Submit Exam</button></div>
+
+<div id="tab-result" style="display:none"><h3>Your Results</h3><div id="resultBox"></div><h4 style="margin-top:16px">Result History</h4><table><thead><tr><th>Name</th><th>Exam</th><th>Score</th><th>Status</th></tr></thead><tbody id="history"></tbody></table></div>
+
+<div id="tab-admin" style="display:none"><h3>Admin Dashboard</h3><p style="font-size:14px">Admin can create, publish / unpublish exams.</p><input id="examName" placeholder="New Exam Name - e.g. Maths Test"><select id="examStatus"><option>Published</option><option>Draft / Unpublished</option></select><button class="btn" onclick="addExam()">+ Create Exam</button><table><thead><tr><th>Exam Name</th><th>Status</th><th>Action</th></tr></thead><tbody id="examList"></tbody></table><p style="margin-top:12px;font-size:13px;color:#666">Total Students: <b id="totalStd">1</b> | Total Exams: <b id="totalEx">3</b> | Avg Score: <b>78%</b></p></div>
+</div></section>
+
+<section id="team"><h2>07 | <span>Work Distribution - Our Team</span></h2><div class="grid"><div class="card"><h3>Pooja Kumari - UI & Homepage</h3><p>Landing page, brand styling, navigation, responsive layout, demo entry point.</p></div><div class="card"><h3>Anurag - Auth & Profile</h3><p>Registration/Login flow, role-based page access, profile forms, account validation.</p></div><div class="card"><h3>Suhel Kumar - Backend & Database</h3><p>Flask routes, SQLite data model, exam records, attempts, answers, scoring logic.</p></div><div class="card"><h3>Pushkar - Dashboards & QA</h3><p>Student/Admin dashboards, result views, animations, integration checks, documentation.</p></div></div></section>
+
+<section id="viva"><h2>08 | <span>Viva Q&A - Mam Kya Poochengi?</span></h2><p class="sub">Inhe ratt lo, kal koi question nahi fasega.</p><div class="viva">
+<details><summary>Q1. EXAMORA kya hai?</summary><p>EXAMORA ek web-based online examination platform hai jisme student exam de sakta hai, admin exam manage kar sakta hai, aur result turant dekh sakta hai.</p></details>
+<details><summary>Q2. Tumne kaunsi technologies use ki?</summary><p>Frontend me HTML, CSS, JavaScript. Backend me Flask (Python). Database me SQLite. Flow: Browser → Flask → SQLite → Response.</p></details>
+<details><summary>Q3. Flask kya hai? SQLite kyu use kiya?</summary><p>Flask Python ka lightweight web framework hai. SQLite lightweight, file-based database hai, student project ke liye best hai. Bade deployment ke liye PostgreSQL chahiye hoga.</p></details>
+<details><summary>Q4. Student aur Admin me kya difference hai?</summary><p>Student: register, exam browse, timed attempt, result dekhna, profile manage. Admin: alag area, exam create, questions maintain, publish/unpublish, student performance review.</p></details>
+<details><summary>Q5. Timer kaise kaam karta hai?</summary><p>Browser me JavaScript timer dikhata hai, lekin asli validation server pe hoti hai. Time khatam hote hi exam auto-submit ho jata hai.</p></details>
+<details><summary>Q6. Scoring kaise hoti hai?</summary><p>Objective (MCQ) ki automatic scoring hoti hai. Answers ko correct answers se compare karke score calculate hota hai aur history me save ho jata hai.</p></details>
+<details><summary>Q7. Security ke liye kya kiya?</summary><p>Role-based access - student admin page nahi khol sakta. Login validation hai. Production ke liye password hashing, HTTPS, backups chahiye.</p></details>
+<details><summary>Q8. Tumhara contribution kya tha? - Pooja</summary><p>Mera part UI & Homepage tha. Maine landing page, brand styling, navigation, responsive layout aur demo entry point banaya.</p></details>
+<details><summary>Q9. Tumhara contribution kya tha? - Anurag / Suhel / Pushkar</summary><p>Anurag: Auth & Profile - Login/Register aur role-based access. Suhel: Backend & Database - Flask routes, SQLite model, scoring logic. Pushkar: Dashboards & QA - Student/Admin dashboards, result views, testing.</p></details>
+<details><summary>Q10. Future scope kya hai?</summary><p>Online proctoring, question bank, analytics dashboard, email notification aur mobile app.</p></details>
+</div></section>
+
+<section><h2>09 | <span>Live Demo Plan for Mam</span></h2><div class="card"><p>1. Homepage dikhao → 2. Student Login karo (Pooja Kumari) → 3. Exam kholo, Timer dikhao → 4. Submit karke Result dikhao → 5. Admin Panel me exam create karo → 6. Team section dikhao<br><br><b>Tip:</b> Test account use karo, pehle se ek backup rakh lo.</p></div></section>
+<footer><h2>THANK YOU - EXAMORA 2.0</h2><p>Questions & Answers - Team: Pooja Kumari • Anurag • Suhel Kumar • Pushkar</p></footer>
+
+<script>
+let qs=[{q:"What is the capital of India?",o:["Mumbai","New Delhi","Kolkata","Chennai"],a:1},{q:"Which is used for styling a website?",o:["HTML","CSS","Python","SQLite"],a:1},{q:"Flask is based on which language?",o:["Java","Python","C++","PHP"],a:1},{q:"Which database is used in EXAMORA?",o:["MySQL","MongoDB","SQLite","Oracle"],a:2},{q:"2 + 2 x 3 = ?",o:["12","8","10","6"],a:1}];
+let exams=[{n:"General Knowledge Test",s:"Published"},{n:"Maths Practice Test",s:"Published"},{n:"Science Quiz",s:"Draft / Unpublished"}];
+let timeLeft=120,timerInt=null;
+function showTab(id,el){document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');['student','exam','result','admin'].forEach(x=>document.getElementById('tab-'+x).style.display=x===id?'block':'none');}
+function renderQs(){document.getElementById('questions').innerHTML=qs.map((qq,i)=>`<div class="q"><b>Q${i+1}. ${qq.q}</b>${qq.o.map((op,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${op}</label>`).join('')}</div>`).join('')}
+renderQs();renderExams();renderHistory();
+function login(){let n=document.getElementById('sname').value||'Pooja Kumari';document.getElementById('loginMsg').innerText='Welcome, '+n+'! Login Successful ✅ Ab Exam tab pe jao.';localStorage.setItem('examora_name',n);startTimer();}
+function startTimer(){if(timerInt) return;timerInt=setInterval(()=>{timeLeft--;let m=Math.floor(timeLeft/60),s=timeLeft%60;document.getElementById('timer').innerText=(m<10?'0'+m:m)+':'+(s<10?'0'+s:s);if(timeLeft<=0){clearInterval(timerInt);alert('Time Up! Auto Submitting...');submitExam();}},1000)}
+function submitExam(){let score=0;qs.forEach((qq,i)=>{let sel=document.querySelector(`input[name="q${i}"]:checked`);if(sel&&parseInt(sel.value)===qq.a)score++});let name=localStorage.getItem('examora_name')||'Pooja Kumari';let hist=JSON.parse(localStorage.getItem('examora_hist')||'[]');hist.unshift({name:name,exam:'General Knowledge Test',score:score+'/5',status:score>=3?'Pass ✅':'Fail ❌'});localStorage.setItem('examora_hist',JSON.stringify(hist));document.getElementById('resultBox').innerHTML=`<div style="background:#dcfce7;padding:20px;border-radius:12px"><h2>Score: ${score}/5 (${score*20}%)</h2><p>${score>=3?'Great Job! 🎉':'Try Again! 💪'}</p></div>`;renderHistory();document.querySelectorAll('.tab')[2].click();}
+function renderHistory(){let hist=JSON.parse(localStorage.getItem('examora_hist')||'[]');document.getElementById('history').innerHTML=hist.length?hist.map(h=>`<tr><td>${h.name}</td><td>${h.exam}</td><td>${h.score}</td><td>${h.status}</td></tr>`).join(''):'<tr><td colspan="4">No attempts yet - Give exam first</td></tr>';document.getElementById('totalStd').innerText=1+hist.length}
+function renderExams(){document.getElementById('examList').innerHTML=exams.map((e,i)=>`<tr><td>${e.n}</td><td>${e.s}</td><td><button onclick="toggleExam(${i})" style="padding:6px 12px;border-radius:8px;cursor:pointer">${e.s==='Published'?'Unpublish':'Publish'}</button></td></tr>`).join('');document.getElementById('totalEx').innerText=exams.length}
+function addExam(){let n=document.getElementById('examName').value;if(!n)return alert('Exam name likho');exams.push({n:n,s:document.getElementById('examStatus').value});renderExams();document.getElementById('examName').value='';alert('Exam Created ✅')}
+function toggleExam(i){exams[i].s=exams[i].s==='Published'?'Draft / Unpublished':'Published';renderExams()}
+</script></body></html>
